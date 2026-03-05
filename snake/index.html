@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake Lab</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="panel">
+        <header class="panelHeader">
+          <p class="eyebrow">Frontend Mini Project</p>
+          <h1>Snake Lab</h1>
+          <p class="subtitle">用方向键 / WASD 驾驶蛇，吃掉橙色方块，别撞墙也别咬到自己。</p>
+        </header>
+
+        <div class="stats" role="status" aria-live="polite">
+          <div class="statCard">
+            <span class="label">Score</span>
+            <strong id="scoreValue">0</strong>
+          </div>
+          <div class="statCard">
+            <span class="label">Best</span>
+            <strong id="bestValue">0</strong>
+          </div>
+          <p id="statusText" class="statusText">准备开始...</p>
+        </div>
+
+        <div class="boardWrap">
+          <canvas id="board" width="600" height="600" aria-label="Snake game board"></canvas>
+        </div>
+
+        <div class="actions">
+          <button id="pauseButton" class="btn ghost" type="button">Pause</button>
+          <button id="restartButton" class="btn solid" type="button">Restart</button>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./app.mjs"></script>
+  </body>
+</html>
